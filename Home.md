@@ -12,7 +12,10 @@
 ### Рабочие пространства
 
 [Доска Miro](https://miro.com/app/board/uXjVMwh3jGY=/) - наша первая штука
+[DockerHub] (https://docs.google.com/document/d/1m7qds-LJMKrGovazb7Cx_GWGnMsklvUSxDY9t5MPSuY/edit?usp=sharing) - доступ
 
 ### Вебинары и сессии
 
 [KickOff встреча 4.08](https://disk.yandex.lt/i/64Iymudqb2ZuUA)
+
+
