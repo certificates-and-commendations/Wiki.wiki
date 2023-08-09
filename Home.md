@@ -19,6 +19,6 @@
 
 [KickOff встреча 4.08](https://disk.yandex.lt/i/64Iymudqb2ZuUA)
 
-[Вебинар по настройке сервера CI/CD 08.08] (https://disk.yandex.lt/i/ip0fm14POcsOzg) 
+[Вебинар по настройке сервера CI/CD 08.08](https://disk.yandex.lt/i/ip0fm14POcsOzg) 
 
 
