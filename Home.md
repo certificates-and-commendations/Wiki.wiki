@@ -21,4 +21,7 @@
 
 [Вебинар по настройке сервера CI/CD 08.08](https://disk.yandex.lt/i/ip0fm14POcsOzg) 
 
+### Созвоны...
+
+[Созвон по обсуждению функционала 12.08](https://drive.google.com/file/d/1wPhLsaRGGwgE2r1d3wWwE3QQSswejN62/view?usp=sharing) 
 
